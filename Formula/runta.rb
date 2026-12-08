@@ -1,12 +1,12 @@
 class Runta < Formula
   desc "CLI for the Runta service"
   homepage "https://github.com/runta-dev/runta"
-  version "0.2.22"
+  version "0.2.23"
 
   on_macos do
     on_arm do
       url "https://github.com/runta-dev/homebrew-tap/releases/download/v#{version}/runta-#{version}-aarch64-apple-darwin.zip"
-      sha256 "f3688ae6ea5be1227ddd8499b99ece7fd47792ec06f0809ff97fa72e3b7a2701"
+      sha256 "36b38d90c4a83a98478d071018cfce10cc2490313fa0912b1e0a747f40e515a5"
     end
 
     on_intel do
